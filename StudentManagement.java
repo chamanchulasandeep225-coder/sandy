@@ -5,6 +5,7 @@ class Student {
     int id;
     String name;
     int marks;
+    INT A,B;
 }
 
 public class StudentManagement {
